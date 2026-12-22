@@ -1,0 +1,10 @@
+{
+  "name": "The Last Reel — Escape Room",
+  "entry": "main.ts",
+  "page": "index.html",
+  "transcript": "TRANSCRIPT.md",
+  "license": "LICENSE",
+  "runtime": "browser",
+  "build": null,
+  "start": "open index.html"
+}
